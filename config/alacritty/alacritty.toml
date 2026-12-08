@@ -9,7 +9,7 @@ bold = { family = "MesloLGS NF", style = "Bold" }
 italic = { family = "MesloLGS NF", style = "Italic" }
 bold_italic = { family = "MesloLGS NF", style = "Bold Italic" }
 
-[shell]
+[terminal.shell]
 args = ["-c", "tmux -f ~/.tmux/tmux.conf new-session -As ${USER} -c ~/Downloads"]
 program = "/bin/zsh"
 
@@ -26,4 +26,6 @@ title = "alacritty"
 chars = "\u001f"
 key = "Slash"
 mods = "Control"
+
+[terminal]
 
